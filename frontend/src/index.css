@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #38bdf8;
+}
+
+.card {
+  background: #020617;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #f8fafc;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button.secondary {
+  background: #16a34a;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+input[type="file"] {
+  background: #020617;
+  color: white;
+  border: 1px solid #334155;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+pre {
+  background: #020617;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 13px;
+}
+
+.status-good {
+  color: #22c55e;
+}
+
+.status-bad {
+  color: #ef4444;
+}
+
+.wallet {
+  font-size: 14px;
+  color: #94a3b8;
+  word-break: break-all;
+}

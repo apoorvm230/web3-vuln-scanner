@@ -1,0 +1,12 @@
+{
+  "contract": "Bank.sol",
+  "status": "Vulnerable",
+  "issues": [
+    {
+      "type": "Reentrancy",
+      "severity": "Critical",
+      "line": 17,
+      "recommendation": "Use Checks-Effects-Interactions pattern"
+    }
+  ]
+}
